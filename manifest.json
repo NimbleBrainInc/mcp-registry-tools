@@ -1,7 +1,8 @@
 {
   "manifest_version": "0.4",
   "name": "@nimblebraininc/registry-tools",
-  "version": "0.1.1",
+  "display_name": "Registry Tools",
+  "version": "0.1.2",
   "description": "Search and resolve MCP server packages from the mpak registry",
   "author": {
     "name": "NimbleBrain Inc",
